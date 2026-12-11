@@ -521,7 +521,7 @@ page("/about/", "About and contact", "Who runs RenoWiseIQ, why it exists and how
 ''')
 
 # ---------------------------------------------------------------- Website privacy
-page("/privacy/", "Website privacy", "How this website handles your data: no cookies, no tracking. The full RenoWiseIQ privacy notice is in the app.",
+page("/privacy/", "Website privacy", "How this website handles your data: no cookies, only anonymous visitor counts. The full RenoWiseIQ privacy notice is in the app.",
      crumbs=[("Website privacy", None)],
      body=f'''
 <article class="page"><div class="wrap narrow">
@@ -529,7 +529,8 @@ page("/privacy/", "Website privacy", "How this website handles your data: no coo
 <p class="meta">Updated {UPDATED_TEXT}</p>
 <p>This page covers renowiseiq.com, the information website you are reading now.</p>
 <ul>
-<li><strong>No cookies and no tracking.</strong> This website does not set cookies and does not use analytics or advertising trackers.</li>
+<li><strong>No cookies.</strong> This website does not set cookies and has no advertising trackers.</li>
+<li><strong>Anonymous visitor counts.</strong> We use Umami, a cookieless analytics service, to count visits and see which pages are useful. It records the page, the referring website, browser, device type and country. It does not store your IP address, does not use cookies and does not follow you across other websites.</li>
 <li><strong>No forms.</strong> This website does not ask for any personal information.</li>
 <li><strong>Server logs.</strong> Like any website, our hosting provider may briefly keep standard technical logs (such as IP address and pages requested) to run and protect the service.</li>
 <li><strong>Fonts and images</strong> are served from this website, not from third parties.</li>
@@ -591,6 +592,7 @@ def render(p):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="53c6aca5-b444-4759-bb88-d0c67ea6feda" data-domains="renowiseiq.com,www.renowiseiq.com"></script>
 {ld}
 </head>
 <body>
