@@ -103,3 +103,17 @@ details>div{padding-bottom:12px}
   table.stack td{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border:0}
   table.stack td::before{content:attr(data-label);color:var(--muted)}
 }
+/* Photos */
+.photo{border-radius:var(--radius);width:100%;height:auto;object-fit:cover;box-shadow:0 8px 28px rgba(36,47,25,.12)}
+.photo.wide{aspect-ratio:16/7;margin:8px 0 24px}
+.hero-photo{aspect-ratio:4/3;max-width:520px;margin-left:auto}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.split .photo{aspect-ratio:3/2}
+.split.flip>img{order:2}
+.split h2{margin-top:0}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:20px}.split.flip>img{order:0}.hero-photo{margin:0 auto}}
+.guide-card{padding:0;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.guide-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(36,47,25,.14);color:var(--ink)}
+.guide-card .card-photo{width:100%;aspect-ratio:16/9;object-fit:cover}
+.guide-card .card-body{padding:18px 20px 20px}
+.guide-card h3{color:var(--orange);margin:0 0 6px}

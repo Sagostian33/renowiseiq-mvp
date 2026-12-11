@@ -38,6 +38,25 @@ ICONS = {
 }
 
 
+PHOTO_SIZES = {
+    "london-terraces": (920, 608), "kitchen-island": (920, 608), "living-room-fireplace": (920, 608),
+    "brick-house": (667, 368), "plans-laptop": (667, 368), "bathroom": (667, 368),
+    "worktop-samples": (666, 368), "kitchen-diner": (666, 368), "plans-tablet": (667, 368),
+    "living-room-garden": (666, 368),
+}
+
+
+def photo(name, alt, cls="photo", eager=False):
+    w, h = PHOTO_SIZES[name]
+    load = "eager" if eager else "lazy"
+    return (f'<img class="{cls}" src="/assets/img/photos/{name}.webp" width="{w}" height="{h}" '
+            f'alt="{escape(alt)}" loading="{load}" decoding="async">')
+
+
+def split(name, alt, inner, flip=False):
+    return f'<div class="split{" flip" if flip else ""}">{photo(name, alt)}<div>{inner}</div></div>'
+
+
 def card(icon, title, text):
     return f'<div class="card"><div class="icon">{ICONS[icon]}</div><h3>{title}</h3><p>{text}</p></div>'
 
@@ -143,19 +162,22 @@ page("/", "Home", "Free renovation cost estimates, quote checks and checked cont
 </div></section>
 
 <section class="section alt"><div class="wrap">
-<h2>Popular cost guides</h2>
-<div class="cards">
-<div class="card"><h3><a href="/cost-guides/new-kitchen-cost-london/">How much does a new kitchen cost?</a></h3><p>Typical ranges for a refresh, a partial update and a full new kitchen.</p></div>
-<div class="card"><h3><a href="/cost-guides/new-bathroom-cost-london/">How much does a new bathroom cost?</a></h3><p>What a typical bathroom refit costs, and what usually isn't included.</p></div>
-<div class="card"><h3><a href="/cost-guides/plumber-cost-london/">How much does a plumber cost?</a></h3><p>Small jobs, radiator swaps and bigger plumbing upgrades.</p></div>
-<div class="card"><h3><a href="/cost-guides/electrician-cost-london/">How much does an electrician cost?</a></h3><p>Extra sockets, a new consumer unit, or a full rewire.</p></div>
-</div>
+{split("london-terraces", "A row of brick terraced houses with front gardens in warm evening light", """<p class="badge">London pilot</p>
+<h2>Starting in London</h2>
+<p>We're piloting in London with four kinds of work: new kitchens, new bathrooms, general plumbing and general electrical work. Starting small lets us get every step right for homeowners and contractors before we grow.</p>
+<p>You can get a free estimate for most home projects anywhere in the UK today.</p>
+<p><a class="btn" href="/homeowners/">How it works for homeowners</a></p>""")}
 </div></section>
 
 <section class="section"><div class="wrap">
-<h2>Are you a contractor?</h2>
+<h2>Popular cost guides</h2>
+GUIDE_CARDS
+</div></section>
+
+<section class="section alt"><div class="wrap">
+{split("plans-laptop", "Floor plans on a laptop and printed drawings on a wooden table", """<h2>Are you a contractor?</h2>
 <p>Win work from homeowners who arrive with a clear brief and a realistic budget. Joining is free, founding contractors pay no fees during the pilot, and most companies are listed within minutes of their ID check.</p>
-<p><a class="btn" href="/contractors/">See how it works for contractors</a></p>
+<p><a class="btn" href="/contractors/">See how it works for contractors</a></p>""", flip=True)}
 </div></section>
 ''')
 
@@ -185,9 +207,11 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 </div>
 </div></section>
 
+<section class="section"><div class="wrap">
+{split("kitchen-diner", "A sage green kitchen diner with a wooden table and garden doors open", """<h2>Honest about our numbers</h2>
+<p>Our estimates start from published UK price ranges. As people use RenoWiseIQ, we add prices from real quotes (anonymously) so the figures follow the local market. Every estimate tells you which kind of evidence it's based on.</p>""")}
+</div></section>
 <section class="section"><div class="wrap narrow">
-<h2>Honest about our numbers</h2>
-<p>Our estimates start from published UK price ranges. As homeowners and contractors use RenoWiseIQ, we add the prices from real quotes (anonymously) so the figures follow the local market. Every estimate tells you which kind of evidence it is based on, and if we genuinely don't have enough, we say so rather than guess.</p>
 <h2>Where we work</h2>
 <p>We're piloting in <strong>London</strong> with four kinds of work: <strong>new kitchens</strong>, <strong>new bathrooms</strong>, <strong>general plumbing</strong> and <strong>general electrical work</strong>. You can get a free estimate for most home projects anywhere in the UK, and we'll add more areas and trades as the pilot grows.</p>
 <h2>App or website?</h2>
@@ -200,12 +224,15 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 page("/contractors/", "For contractors", "Win renovation work from homeowners with a clear brief and a realistic budget. Free to join, no lead fees, founding contractors pay nothing during the London pilot.",
      crumbs=[("For contractors", None)],
      body=f'''
-<section class="hero"><div class="wrap narrow">
+<section class="hero"><div class="wrap grid">
+<div>
 <p class="badge">Founding contractors wanted in London</p>
 <h1>For contractors: better briefs, fairer competition, no lead fees</h1>
 <p class="lead">RenoWiseIQ sends you homeowners who already have a clear description of the job and a realistic idea of the cost. You don't pay to see jobs or to quote.</p>
 <div class="cta-row"><a class="btn" href="{APP}">Join as a contractor</a><a class="btn ghost" href="/contractor-checks/">How checks work</a></div>
 <p class="note">Choose "Contractor" when you sign in or create your account.</p>
+</div>
+{photo("plans-tablet", "A tablet showing a floor plan next to printed drawings and a notebook", "photo hero-photo", eager=True)}
 </div></section>
 
 <section class="section alt"><div class="wrap">
@@ -247,6 +274,7 @@ page("/contractor-checks/", "How contractor checks work", "Every contractor on R
      body=f'''
 <article class="page"><div class="wrap narrow">
 <h1>How contractor checks work</h1>
+{photo("brick-house", "A red brick detached house with a front garden", "photo wide", eager=True)}
 <p class="lead">We want homeowners to feel safe and contractors of every size to get a fair chance. So there is a short list of checks every contractor must pass, and a longer list of extra checks that show on their profile.</p>
 
 <h2>Checks every listed contractor has passed</h2>
@@ -333,9 +361,9 @@ GUIDE_NOTE = '''<div class="callout"><p><strong>About these figures.</strong> Th
 GUIDES = []
 
 
-def guide(slug, title, short, description, intro, sections, sources, faqs, vat_note=" and VAT"):
+def guide(slug, title, short, description, intro, sections, sources, faqs, vat_note=" and VAT", img=None):
     path = f"/cost-guides/{slug}/"
-    GUIDES.append((path, short, description))
+    GUIDES.append((path, short, description, img))
     schema = [{
         "@context": "https://schema.org", "@type": "Article", "headline": title,
         "description": description, "dateModified": UPDATED.isoformat(),
@@ -350,6 +378,7 @@ def guide(slug, title, short, description, intro, sections, sources, faqs, vat_n
 <h1>{title}</h1>
 <p class="meta">Updated {UPDATED_TEXT}</p>
 <p class="lead">{intro}</p>
+{photo(img[0], img[1], "photo wide", eager=True) if img else ""}
 {sections}
 {GUIDE_NOTE.format(vat=vat_note)}
 <h2>Questions people ask</h2>
@@ -384,7 +413,8 @@ guide("new-kitchen-cost-london", "How much does a new kitchen cost in London?", 
       [("Checkatrade, new kitchen cost guide (March 2026)", "https://www.checkatrade.com/blog/cost-guides/new-kitchen-cost/")],
       [("How long does a new kitchen take to fit?", "A straightforward full kitchen in the same layout usually takes one to three weeks of work on site, plus lead time for units and worktops."),
        ("Do I need building regulations approval for a new kitchen?", "Usually not for a like-for-like replacement. New electrical circuits must meet the wiring regulations and be certified, gas work must be done by a Gas Safe engineer, and structural changes need building control."),
-       ("Are London kitchens more expensive?", "Often, yes. Labour, parking and waste removal tend to cost more in London, so expect quotes towards the upper end of each range or above it.")])
+       ("Are London kitchens more expensive?", "Often, yes. Labour, parking and waste removal tend to cost more in London, so expect quotes towards the upper end of each range or above it.")],
+      img=("kitchen-island", "A sage green kitchen with a wooden island, stools and pendant lights"))
 
 guide("new-bathroom-cost-london", "How much does a new bathroom cost in London?", "New bathroom cost",
       "Typical 2026 price ranges for a bathroom refresh, a new suite and a full bathroom refit, what's included and what usually costs extra.",
@@ -410,7 +440,8 @@ guide("new-bathroom-cost-london", "How much does a new bathroom cost in London?"
        ("Homebuilding & Renovating, bathroom cost guide (November 2024)", "https://www.homebuilding.co.uk/")],
       [("How long does a bathroom refit take?", "Most full bathroom refits in the same layout take one to two weeks on site."),
        ("Is a shower room cheaper than a bathroom?", "Often a little, because there's no bath, but a walk-in shower with a wet-room floor can cost as much as a bath, or more."),
-       ("Are London bathrooms more expensive?", "Usually. Labour and waste disposal cost more in London, so expect quotes towards the top of each range.")])
+       ("Are London bathrooms more expensive?", "Usually. Labour and waste disposal cost more in London, so expect quotes towards the top of each range.")],
+      img=("bathroom", "A cream bathroom with a wooden vanity, walk-in shower and toilet"))
 
 guide("plumber-cost-london", "How much does a plumber cost in London?", "Plumber cost",
       "Typical 2026 prices for small plumbing jobs, radiator replacements and bigger plumbing upgrades, and what to ask before you book a plumber.",
@@ -432,7 +463,8 @@ guide("plumber-cost-london", "How much does a plumber cost in London?", "Plumber
 <li>For anything involving gas, check the engineer's Gas Safe registration. On RenoWiseIQ, contractors offering gas work must have it.</li></ul>''',
       [("Checkatrade, plumber cost guide (2026)", "https://www.checkatrade.com/blog/cost-guides/plumber-cost/")],
       [("How much does a plumber charge per hour in London?", "London plumbers often charge more than the UK average. Many quote a minimum call-out or half-day charge rather than a pure hourly rate, so ask how they charge before booking."),
-       ("Can a plumber fit a boiler?", "Only if they are Gas Safe registered. Always check the registration number for any gas work.")])
+       ("Can a plumber fit a boiler?", "Only if they are Gas Safe registered. Always check the registration number for any gas work.")],
+      img=("worktop-samples", "Wood, stone and tile samples laid out on a kitchen worktop"))
 
 guide("electrician-cost-london", "How much does an electrician cost in London?", "Electrician cost",
       "Typical 2026 prices for small electrical jobs, a new consumer unit and a full house rewire, and what certificates you should get.",
@@ -455,7 +487,8 @@ guide("electrician-cost-london", "How much does an electrician cost in London?",
        ("Checkatrade, rewire cost guide (March 2023)", "https://www.checkatrade.com/blog/cost-guides/rewire-house-cost/")],
       [("How long does a full rewire take?", "A typical 3-bedroom house takes around one to two weeks, and it's disruptive, so many people plan it before redecorating."),
        ("Do I need an electrical certificate?", "For notifiable work, yes. Ask for an Electrical Installation Certificate or Minor Works Certificate, and keep it with your house documents.")],
-      vat_note=" and, unless stated otherwise, VAT")
+      vat_note=" and, unless stated otherwise, VAT",
+      img=("living-room-garden", "A living room with lamps, sofas and garden doors"))
 
 page("/cost-guides/", "Cost guides", "Free renovation cost guides for UK homeowners: new kitchens, new bathrooms, plumbers and electricians, with typical 2026 price ranges.",
      crumbs=[("Cost guides", None)],
@@ -463,9 +496,8 @@ page("/cost-guides/", "Cost guides", "Free renovation cost guides for UK homeown
 <article class="page"><div class="wrap">
 <h1>Renovation cost guides</h1>
 <p class="lead">Typical 2026 prices for common home projects, with what's included and what usually costs extra. For a range that fits your own home, use the free estimate in the app.</p>
-<div class="cards">
-''' + "".join(f'<div class="card"><h3><a href="{p}">{escape(t)}</a></h3><p>{escape(d)}</p></div>' for p, t, d in GUIDES) + f'''
-</div>
+GUIDE_CARDS
+
 {app_band("Get a free estimate for your own project", "Tell the Advisor about your home and your plans.", "Get a free estimate")}
 </div></article>
 ''')
@@ -477,6 +509,7 @@ page("/about/", "About and contact", "Who runs RenoWiseIQ, why it exists and how
 <article class="page"><div class="wrap narrow">
 <h1>About RenoWiseIQ</h1>
 <p class="lead">RenoWiseIQ exists to help homeowners avoid expensive renovation mistakes, and to help good contractors win work fairly.</p>
+{photo("living-room-fireplace", "A bright living room with a fireplace, sofas and tall sash windows", "photo wide", eager=True)}
 <p>Renovating is one of the biggest things most people spend money on, yet it's hard to know what a job should cost, whether a quote is complete, or who to trust. RenoWiseIQ brings those answers together: realistic price ranges, plain-English quote checks (coming soon), and contractors whose checks and track record are out in the open.</p>
 <p>We're starting with a pilot in London, focused on new kitchens, new bathrooms, general plumbing and general electrical work, so we can get the experience right for homeowners and contractors before we grow.</p>
 <h2>Contact</h2>
@@ -588,7 +621,17 @@ def render(p):
 '''
 
 
+def guide_cards():
+    out = []
+    for path, short, desc, img in GUIDES:
+        pic = photo(img[0], img[1], "card-photo") if img else ""
+        out.append(f'<a class="card guide-card" href="{path}">{pic}<div class="card-body"><h3>{escape(short)}</h3><p>{escape(desc)}</p></div></a>')
+    return '<div class="cards guides">' + "".join(out) + "</div>"
+
+
 def main():
+    for p in PAGES:
+        p["body"] = p["body"].replace("GUIDE_CARDS", guide_cards())
     urls = []
     for p in PAGES:
         if p["path"].endswith(".html"):
