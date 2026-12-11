@@ -313,7 +313,7 @@ FAQS = [
     ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot we plan a small success fee on jobs won through RenoWiseIQ, capped per job, and we'll publish the terms before it applies."),
     ("How quickly will my company be listed?", "Most companies are listed within minutes of passing the ID check. If you do gas or electrical work, we check your registration by hand, usually within a working day."),
     ("Can I use RenoWiseIQ on a computer at the office?", "Yes. The app works on a desktop browser as well as a phone, which many contractors find easier for managing quotes and bookings."),
-    ("Who runs RenoWiseIQ and how do I get help?", f'RenoWiseIQ is run by Anthony John Rimmer, a sole trader based in the UK. For help, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
+    ("Who runs RenoWiseIQ and how do I get help?", f'RenoWiseIQ is a small UK business, registered with the Information Commissioner\'s Office (registration ZC326215). For help, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
     ("How do you use my data?", 'We only use your data to run the service, and we never sell it. Our full privacy notice is in the app under Help and info. We are registered with the Information Commissioner\'s Office (registration ZC326215).'),
 ]
 page("/faqs/", "FAQs", "Answers to common questions about RenoWiseIQ: free estimates, quote checks, contractor checks, pricing and where we work.",
@@ -482,7 +482,7 @@ page("/about/", "About and contact", "Who runs RenoWiseIQ, why it exists and how
 <h2>Contact</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Company information</h2>
-<p>RenoWiseIQ is a trading name of Anthony John Rimmer, a sole trader in the United Kingdom. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
+<p>RenoWiseIQ is a UK business. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
 {app_band()}
 </div></article>
 ''')
@@ -502,7 +502,7 @@ page("/privacy/", "Website privacy", "How this website handles your data: no coo
 <li><strong>Fonts and images</strong> are served from this website, not from third parties.</li>
 </ul>
 <p>When you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a>, our full privacy notice applies. You can read it in the app under Help and info, then Privacy notice.</p>
-<p>The data controller is Anthony John Rimmer, trading as RenoWiseIQ, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>The data controller is RenoWiseIQ, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </div></article>
 ''')
 
@@ -578,7 +578,7 @@ def render(p):
 <div><h2>Contractors</h2><ul><li><a href="/contractors/">Join as a contractor</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/faqs/">FAQs</a></li></ul></div>
 <div><h2>RenoWiseIQ</h2><ul><li><a href="/about/">About and contact</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
 </div>
-<p class="legal">© 2026 RenoWiseIQ, a trading name of Anthony John Rimmer (sole trader), United Kingdom. ICO registration ZC326215.</p>
+<p class="legal">© 2026 RenoWiseIQ, United Kingdom. ICO registration ZC326215.</p>
 </div></footer>
 <script>
 (function(){{var b=document.querySelector('.menu-toggle'),n=document.getElementById('site-nav');if(!b)return;b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');}});}})();
