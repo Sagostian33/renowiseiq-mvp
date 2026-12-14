@@ -134,7 +134,7 @@ page("/", "Home", "Free renovation cost estimates, quote checks and checked cont
 <div>
 <p class="badge">Now piloting in London</p>
 <h1>Know what your renovation should cost before you spend a penny</h1>
-<p class="lead">RenoWiseIQ helps homeowners avoid costly renovation mistakes. Get a free cost estimate, find contractors whose checks you can see for yourself, and soon, check whether a quote looks fair.</p>
+<p class="lead">RenoWiseIQ helps homeowners avoid costly renovation mistakes. Get a free cost estimate, check whether a quote looks fair, and find contractors whose checks you can see for yourself.</p>
 <div class="cta-row"><a class="btn" href="{APP}">Get a free estimate</a><a class="btn ghost" href="/contractors/">I'm a contractor</a></div>
 <p class="note">Free for homeowners. Works in your browser on phone, tablet or computer. No download needed.</p>
 </div>
@@ -145,7 +145,7 @@ page("/", "Home", "Free renovation cost estimates, quote checks and checked cont
 <h2>Three ways RenoWiseIQ helps</h2>
 <div class="cards">
 {card("calc", "Free cost estimate", "Tell the RenoWiseIQ Advisor about your project in plain words. You get a likely price range with the assumptions spelled out, so you know what is and isn't included.")}
-{card("doc", "Quote check (coming soon)", "Already have a quote? Soon you'll be able to upload it for a free quick price check, with a deeper assessment of scope gaps, exclusions and risks if you want one.")}
+{card("doc", "Quote check", "Already have a quote? Upload it for a price check and an assessment of scope gaps, exclusions and risks. Free during the London pilot.")}
 {card("shield", "Checked contractors", "Ask for quotes from local tradespeople. Every listed contractor has passed an ID check, and you can see which other checks they hold and when they were done.")}
 </div>
 </div></section>
@@ -200,7 +200,7 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 <div class="cards">
 {card("chat", "Talk it through", "The RenoWiseIQ Advisor asks a few simple questions about your home and your plans, then gives you a price range first and the detail after.")}
 {card("calc", "Get a free estimate", "See a likely range for your job, what it assumes, and what it leaves out, such as moving rooms, structural work or design fees.")}
-{card("doc", "Check a quote (coming soon)", "Upload a quote for a free quick price check. We'll tell you plainly whether we have enough evidence and where our figures come from.")}
+{card("doc", "Check a quote", "Upload a quote for a price check, free during the pilot. We'll tell you plainly whether we have enough evidence and where our figures come from.")}
 {card("shield", "Find checked trades", "Request quotes from contractors near you. See each company's checks, ratings and how far away they are before you choose.")}
 {card("pin", "Keep it in one place", "Your projects, quotes, messages and alerts sit together in your account, so nothing gets lost in texts and emails.")}
 {card("star", "Rate the job", "When the job is done, you rate it. Ratings count how close the final bill was to the quote, not just how friendly the contractor was.")}
@@ -261,7 +261,7 @@ page("/contractors/", "For contractors", "Win renovation work from homeowners wi
 
 <section class="section alt"><div class="wrap narrow">
 <h2>What it costs</h2>
-<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, we plan to charge a small success fee only on jobs you win through RenoWiseIQ, with a cap per job. We'll publish the exact terms well before any fee applies, and you'll agree to them in the app first. <a href="/pricing/">See pricing</a>.</p>
+<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1.5% of the job value excluding VAT, capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
 <h2>Fair quoting</h2>
 <p>Homeowners see the overall price you quote, and any changes you agree with them. Ratings weigh how close the final bill was to the quote, so contractors who quote honestly do well.</p>
 {app_band("Become a founding contractor", "Free during the pilot. Listed within minutes for most trades.", "Join as a contractor")}
@@ -313,33 +313,34 @@ page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners during the Londo
 <h2>For homeowners</h2>
 <div class="table-wrap"><table><thead><tr><th scope="col">What you get</th><th scope="col">Price</th></tr></thead><tbody>
 <tr><th scope="row">Free cost estimate with the RenoWiseIQ Advisor</th><td>Free</td></tr>
-<tr><th scope="row">Quick price check on a quote</th><td>Free (coming soon)</td></tr>
+<tr><th scope="row">Quick price check on a quote</th><td>Free</td></tr>
 <tr><th scope="row">Requesting quotes from checked contractors, messaging and project tracking</th><td>Free</td></tr>
-<tr><th scope="row">Full quote assessment (scope gaps, exclusions, risks)</th><td>Coming soon, at a small price per quote with cheaper bundles</td></tr>
+<tr><th scope="row">Full quote assessment (scope gaps, exclusions, risks)</th><td>Free during the London pilot. Later, a small price per quote with cheaper bundles</td></tr>
 </tbody></table></div>
 
 <h2>For contractors</h2>
 <div class="table-wrap"><table><thead><tr><th scope="col">What you get</th><th scope="col">Price</th></tr></thead><tbody>
 <tr><th scope="row">Joining, ID check and listing</th><td>Free</td></tr>
 <tr><th scope="row">Seeing jobs, sending quotes and messaging</th><td>Free, no lead fees</td></tr>
+<tr><th scope="row">Quote helper for quotes to RenoWiseIQ homeowners</th><td>Free</td></tr>
 <tr><th scope="row">Founding contractors during the London pilot</th><td>No fees at all</td></tr>
-<tr><th scope="row">After the pilot</th><td>A small success fee on jobs you win through RenoWiseIQ, capped per job</td></tr>
+<tr><th scope="row">After the pilot</th><td>1.5% of the job value (ex VAT) on jobs you win through RenoWiseIQ, capped at £300 per job. Founding contractors keep this rate for 24 months</td></tr>
 </tbody></table></div>
-<p>We'll publish exact prices and terms before anything is charged. Nobody will be charged without agreeing to the price in the app first.</p>
+<p>Nobody is charged without agreeing to the price in the app first, and we give at least 30 days' notice before any fee starts or changes. Full details: <a href="/contractor-terms/">contractor terms</a> and <a href="/refunds/">cancellations and refunds</a>.</p>
 {app_band()}
 </div></article>
 ''')
 
 # ---------------------------------------------------------------- FAQs
 FAQS = [
-    ("What is RenoWiseIQ?", "RenoWiseIQ helps UK homeowners avoid costly renovation mistakes. You can get a free cost estimate and request quotes from contractors whose checks you can see. Quote checks are coming soon."),
-    ("Is RenoWiseIQ free for homeowners?", "Yes. The cost estimate, requesting quotes, messaging contractors and tracking your project are all free. Quote checks are coming soon: a free quick price check, and a deeper assessment at a small price per quote."),
+    ("What is RenoWiseIQ?", "RenoWiseIQ helps UK homeowners avoid costly renovation mistakes. You can get a free cost estimate and request quotes from contractors whose checks you can see. You can also have a quote checked, free during the pilot."),
+    ("Is RenoWiseIQ free for homeowners?", "Yes. The cost estimate, requesting quotes, messaging contractors and tracking your project are all free. Quote checks are free during the London pilot. Later, a quick price check stays free and a deeper assessment will cost a small price per quote."),
     ("Where does RenoWiseIQ work?", "We're piloting in London for new kitchens, new bathrooms, general plumbing and general electrical work. You can get a free estimate for most home projects anywhere in the UK."),
     ("Where do your price ranges come from?", "Our first ranges come from published UK cost guides, which we review and turn into ranges with clear assumptions. As people use RenoWiseIQ we add prices from real quotes, anonymously, so estimates follow the local market. Every estimate says which kind of evidence it is based on."),
     ("Is an estimate the same as a quote?", "No. An estimate is a guide to help you budget and judge quotes. Only a contractor who has seen the job can give you a quote."),
     ("How are contractors checked?", 'Every listed contractor has passed an ID check run by our partner Didit and a contact check. Gas work needs a Gas Safe number and notifiable electrical work a NICEIC or NAPIT number, which we check by hand. Extra checks show as dated badges. <a href="/contractor-checks/">Read more about checks</a>.'),
     ("Do I need to download an app?", "No. RenoWiseIQ works in any modern browser on a phone, tablet or computer. iPhone and Android apps will follow."),
-    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot we plan a small success fee on jobs won through RenoWiseIQ, capped per job, and we'll publish the terms before it applies."),
+    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot the only fee is 1.5% of the job value (ex VAT) on jobs won through RenoWiseIQ, capped at £300 per job, with at least 30 days' notice before it starts."),
     ("How quickly will my company be listed?", "Most companies are listed within minutes of passing the ID check. If you do gas or electrical work, we check your registration by hand, usually within a working day."),
     ("Can I use RenoWiseIQ on a computer at the office?", "Yes. The app works on a desktop browser as well as a phone, which many contractors find easier for managing quotes and bookings."),
     ("Who runs RenoWiseIQ and how do I get help?", f'RenoWiseIQ is a small UK business, registered with the Information Commissioner\'s Office (registration ZC326215). For help, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
@@ -601,82 +602,265 @@ page("/how-scores-work/", "How contractor scores work", "How RenoWiseIQ works ou
 </div></article>
 ''')
 
-# ---------------------------------------------------------------- Terms
+# ---------------------------------------------------------------- Legal pages
+TERMS_VERSION = "14 December 2026"
+
 page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner or a contractor, in plain English.",
      crumbs=[("Terms of use", None)],
      body=f'''
 <article class="page"><div class="wrap narrow">
 <h1>Terms of use</h1>
-<p class="meta">Version 13 December 2026</p>
-<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is run by a sole trader based in the UK, trading as RenoWiseIQ (ICO registration ZC326215). You can contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p class="meta">Version {TERMS_VERSION}</p>
+<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is run by a sole trader based in the UK, trading as RenoWiseIQ (ICO registration ZC326215). Contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>They are written in plain English on purpose. They work together with:</p>
+<ul>
+<li><a href="/contractor-terms/">Contractor terms</a> (for contractors only, including fees and how listings are ordered)</li>
+<li><a href="/how-scores-work/">How scores work</a></li>
+<li><a href="/review-policy/">Review policy</a></li>
+<li><a href="/refunds/">Cancellations and refunds</a></li>
+<li><a href="/complaints/">Complaints and disputes</a></li>
+<li>The privacy notice in the app, under Help and info</li>
+</ul>
 
-<h2>1. What RenoWiseIQ does</h2>
-<p>RenoWiseIQ gives homeowners free cost estimates and quote checks, and introduces them to contractors. Any contract for building work is between the homeowner and the contractor. We are not a party to it, we do not carry out work, and we do not guarantee any contractor's work.</p>
-<p>Estimates and quote checks are guidance based on published price ranges and quotes shared through RenoWiseIQ. They are not a survey, a valuation or professional advice.</p>
+<h2>1. What RenoWiseIQ does, and what it does not do</h2>
+<p>RenoWiseIQ gives homeowners free cost estimates and quote checks, and introduces them to contractors. Contractors use it to find work, send quotes and build their reputation.</p>
+<ul>
+<li><strong>We introduce; we do not build.</strong> Any contract for building work is between the homeowner and the contractor. We are not a party to it, we do not carry out, supervise or inspect work, and we do not guarantee any contractor's work, prices or conduct.</li>
+<li><strong>Checks are limited and dated.</strong> Each badge says exactly what was checked and when, for example an ID check, a Companies House check or a Gas Safe number. A badge is not a recommendation, and things can change after the date shown. Check that a contractor is right for your job before you hire them.</li>
+<li><strong>Estimates and quote checks are guidance.</strong> They are based on published price ranges and on quotes shared through RenoWiseIQ, and they always say which. They are not a survey, a valuation, or legal, financial or professional advice.</li>
+</ul>
 
 <h2>2. Your account</h2>
 <ul>
 <li>You must be 18 or over and give accurate details.</li>
 <li>An email address can be a homeowner account or a contractor account, not both.</li>
-<li>Keep your sign-in details private. You are responsible for what happens in your account.</li>
-<li>You must tick to accept these terms before using your account. If we change them, we will ask you to accept the new version.</li>
+<li>Keep your sign-in details private. Tell us straight away if you think someone else has used your account.</li>
+<li>You must accept these terms before using your account. If we make an important change, we will tell you and ask you to accept the new version.</li>
 </ul>
 
-<h2>3. Using RenoWiseIQ fairly</h2>
+<h2>3. Rules everyone must follow</h2>
+<p>You must not:</p>
 <ul>
-<li>Be honest in project details, quotes, messages, completion details and reviews.</li>
-<li>Do not harass, mislead or discriminate against anyone.</li>
-<li>Do not upload anything unlawful, harmful or that you do not have the right to share.</li>
-<li>Phone numbers and email addresses are hidden in messages until a quote is accepted. Please do not try to get around this.</li>
+<li>give false or misleading information in projects, quotes, messages, completion details or reviews;</li>
+<li>threaten, harass, abuse or discriminate against anyone;</li>
+<li>post fake reviews, review your own business, or offer or accept anything in return for a review;</li>
+<li>arrange work found through RenoWiseIQ outside the app to avoid the contractor fee, or share contact details before a quote is accepted;</li>
+<li>upload anything unlawful, harmful, or that you do not have the right to share, including other people's personal details;</li>
+<li>try to get into accounts or data that are not yours, copy the service in bulk, or interfere with how it works;</li>
+<li>open a new account after we have closed yours, or use someone else's account.</li>
 </ul>
 
 <h2>4. Homeowners</h2>
 <ul>
-<li>Using RenoWiseIQ is free for homeowners.</li>
-<li>When a job you agreed through RenoWiseIQ finishes, please confirm the final price, or tell us it did not go ahead. If the planned finish date is more than a month past and you have not told us how the job ended, you cannot ask for new quotes until you do.</li>
-<li>Reviews must describe your own experience of the job.</li>
+<li>Using RenoWiseIQ is free for homeowners. If we ever offer a paid extra, you will see the price and accept it before paying anything.</li>
+<li>When a job you agreed through RenoWiseIQ ends, please tell us how it ended. If the planned finish date is more than a month past and you have not told us, you cannot ask for new quotes until you do. Free estimates are always available.</li>
+<li>Your reviews must describe your own experience of the job.</li>
 </ul>
 
 <h2>5. Contractors</h2>
-<ul>
-<li>To be listed you must pass an ID check and confirm your contact details. Gas work needs Gas Safe registration, and notifiable electrical work needs an approved scheme registration. Other checks are optional and shown as badges.</li>
-<li>You agree to pay the success fee in your contractor fee terms on jobs you win through RenoWiseIQ. The fee is due when the homeowner and you both confirm the job is finished at the same final price.</li>
-<li><strong>Introductions:</strong> the fee is also due on any work you agree with a homeowner you were introduced to through RenoWiseIQ within 12 months of the introduction, wherever that work is agreed.</li>
-<li>Your quotes must be genuine and must include the whole price of the job you are quoting for. Changes to the price must be agreed with the homeowner in the app.</li>
-<li>Promoted placements are paid separately and do not change your Track record score.</li>
-</ul>
+<p>If you use RenoWiseIQ as a contractor, the <a href="/contractor-terms/">contractor terms</a> also apply. They cover listing, quotes, the success fee, promoted placements and what happens if we restrict your account.</p>
 
 <h2>6. Reviews and scores</h2>
-<p>Contractors receive a public Track record score, and homeowners receive a rating that only contractors can see. <a href="/how-scores-work/">How scores work</a> explains every part, and forms part of these terms.</p>
-<ul>
-<li>Only finished jobs booked through RenoWiseIQ can be reviewed.</li>
-<li>We check written comments and replies before they are published, and may remove personal details, abuse or claims unrelated to the job.</li>
-<li>Do not offer or accept anything in return for a review, or review your own business.</li>
-</ul>
+<p>Only finished jobs booked through RenoWiseIQ can be reviewed. We keep genuine reviews up, whether good or bad. What we remove, and how to complain about a review, is in the <a href="/review-policy/">review policy</a>. <a href="/how-scores-work/">How scores work</a> explains the Track record score and homeowner ratings.</p>
 
-<h2>7. Breaking the rules</h2>
-<p>We review warning signs, such as attempts to share contact details early or a job finished outside RenoWiseIQ. We act only on clear evidence, and we ask for your side first.</p>
+<h2>7. If you break these rules</h2>
+<p>We act on clear evidence, not suspicion, and we normally ask for your side first. Depending on how serious it is, we may:</p>
 <ul>
-<li>First confirmed breach: a written warning, and any fee due is still charged.</li>
-<li>Second confirmed breach within 12 months: "Plays fair: not met" on the contractor's profile for 6 months, a 1-star reduction in their score for that time, and no promoted placements.</li>
-<li>Third breach, or a serious one such as fraud: we may suspend or close the account.</li>
+<li>send a written warning;</li>
+<li>remove content that breaks these terms;</li>
+<li>limit what you can do, for example asking for new quotes or being shown in search;</li>
+<li>suspend your account while we look into it, if we need to protect other people;</li>
+<li>close your account, and refuse a new one.</li>
 </ul>
-<p>We may also suspend an account straight away to protect other people while we look into a serious concern.</p>
+<p>We will tell you what we did and why, unless the law stops us or telling you would put someone at risk. You can ask us to look again by emailing <a href="mailto:{EMAIL}">{EMAIL}</a> within 30 days; someone who was not involved in the first decision will review it where we can. If we got it wrong, we will put things right. Contractors have extra notice rights in the contractor terms.</p>
+<p>We never refuse or close an account because of who someone is, such as their age, disability, race, religion, sex, sexual orientation or other protected characteristic. We act only on what people do.</p>
+<p>To stop people coming back after we have closed their account for serious or repeated breaches, we keep a short record (such as the email address, phone number and, for contractors, the ID check result). The privacy notice explains this and how long we keep it.</p>
 
 <h2>8. Disputes between homeowners and contractors</h2>
-<p>If you disagree about whether a job finished, or its final price, tell us in the app. We will look at what both sides tell us, but we cannot decide legal claims about the work itself. Those are between you and the other party.</p>
+<p>If you disagree about the work, whether a job finished, or the final price, start by talking to each other. If that does not work, our free <a href="/complaints/">help with disputes</a> can look at the messages, quotes and photos in the app and give a view. We cannot decide legal claims about the work itself: those stay between you and the other party, and we point you to the right next step.</p>
 
-<h2>9. Our responsibility</h2>
-<p>We take reasonable care to run RenoWiseIQ well. We are not responsible for the work, goods or conduct of contractors or homeowners, or for losses caused by relying on estimates instead of professional advice. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer.</p>
+<h2>9. Our responsibility to you</h2>
+<ul>
+<li>We will provide our service with reasonable care and skill. If a paid service we provide is faulty, we will put it right or refund it, as set out in <a href="/refunds/">cancellations and refunds</a>.</li>
+<li>We are not responsible for the work, goods, advice, prices or conduct of contractors or homeowners, or for losses caused by relying on an estimate or quote check instead of getting a quote, a survey or professional advice.</li>
+<li>We are not responsible for losses we could not reasonably have foreseen, or for business losses suffered by homeowners.</li>
+<li>Apart from the things below, our total responsibility to a homeowner is limited to the greater of £100 or what you paid us in the 12 months before the problem.</li>
+<li>Nothing in these terms limits our responsibility for death or personal injury caused by our negligence, for fraud, or for anything else the law does not let us limit. Nothing affects your legal rights as a consumer.</li>
+</ul>
 
-<h2>10. Your data</h2>
+<h2>10. The service itself</h2>
+<p>We work hard to keep RenoWiseIQ available and accurate, but we may change, pause or stop parts of it, for example to fix problems or improve it. During the London pilot some features are new and may change quickly. If we stop a service you have paid for, we will refund the part you have not used.</p>
+
+<h2>11. Your data</h2>
 <p>How we use personal data is explained in the privacy notice in the app, under Help and info.</p>
 
-<h2>11. Closing your account</h2>
-<p>You can close your account at any time from Help and info. Fees already due must still be paid. Reviews you have left may stay, without your name.</p>
+<h2>12. Closing your account</h2>
+<p>You can close your account at any time from Help and info. Fees already due must still be paid. Reviews you have left may stay, without your name, so that other people's scores stay fair.</p>
 
-<h2>12. Changes and law</h2>
-<p>We may update these terms, and will tell you about important changes before they apply. These terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, you can also bring a claim in your local courts.</p>
+<h2>13. Changes and law</h2>
+<p>We may update these terms. We will tell you about important changes before they apply, and ask you to accept them. These terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, you can also bring a claim in your local courts.</p>
+</div></article>
+''')
+
+page("/contractor-terms/", "Contractor terms", "The extra terms for contractors on RenoWiseIQ: listing, quotes, the success fee, promoted placements and account decisions.",
+     crumbs=[("Terms of use", "/terms/"), ("Contractor terms", None)],
+     body=f'''
+<article class="page"><div class="wrap narrow">
+<h1>Contractor terms</h1>
+<p class="meta">Version {TERMS_VERSION}</p>
+<p>These terms apply to businesses using RenoWiseIQ as a contractor, together with the <a href="/terms/">terms of use</a>. You use RenoWiseIQ as a business, not as a consumer.</p>
+
+<h2>1. Getting listed</h2>
+<ul>
+<li>To be listed you must pass an ID check (run by Didit) and confirm a business email, a UK phone number and a UK postcode.</li>
+<li>Gas work needs Gas Safe registration. Notifiable electrical work needs registration with an approved scheme such as NICEIC or NAPIT. We check these before listing you for that work, usually within a working day.</li>
+<li>Other checks, such as Companies House, insurance or a CCJ report you upload, are optional. Each shows as a badge with its date.</li>
+<li>You must keep your details, registrations and insurance up to date, and tell us if anything changes.</li>
+</ul>
+
+<h2>2. How the contractor list is ordered</h2>
+<p>Homeowners see contractors who do the trade they need. The main list is ordered by:</p>
+<ol>
+<li>distance between the homeowner's postcode and your business postcode (nearest first); then</li>
+<li>your Track record score, explained in <a href="/how-scores-work/">How scores work</a>.</li>
+</ol>
+<p>Homeowners can change the order. <strong>Featured</strong> placements, when offered, appear in a separate row clearly labelled "Featured", with no more than 3 per trade and area. Paying for Featured never changes your score, your badges or your place in the main list. Only contractors in good standing (ID checked, "Plays fair" met, and a Track record of at least 4.0 or "New") can be Featured.</p>
+
+<h2>3. Quotes</h2>
+<ul>
+<li>Quotes must be genuine and include the whole price of the job you are quoting for, with VAT shown clearly.</li>
+<li>Changes to the price must be agreed with the homeowner in the app, so both sides have a record.</li>
+<li>The quote helper is free for quotes you send to homeowners through RenoWiseIQ. If we offer it for quotes to your own customers outside RenoWiseIQ, the price will be shown before you buy.</li>
+</ul>
+
+<h2>4. The success fee</h2>
+<ul>
+<li>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay no fees.</li>
+<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1.5% of the job value excluding VAT, capped at £300 per job</strong>. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
+<li>The fee is fixed when the homeowner accepts your quote. Agreed price changes in the app change it; nothing else does.</li>
+<li>It is due when you and the homeowner both confirm the job is finished at the same final price. If the job is cancelled before work starts, no fee is due.</li>
+<li>We send one statement a month and take payment by card or the method shown.</li>
+<li><strong>Introductions:</strong> the fee is also due on work you agree with a homeowner you met through RenoWiseIQ within 12 months of the introduction, wherever that work is agreed.</li>
+<li>We will give at least 30 days' notice before changing the fee or any other part of these terms. A change never applies to jobs already accepted. If you do not agree to a change, you can close your account before it applies.</li>
+</ul>
+
+<h2>5. Plays fair</h2>
+<p>RenoWiseIQ is free for homeowners because contractors pay a small fee on jobs they win. Taking a job outside RenoWiseIQ to avoid the fee breaks these terms. The steps we take are set out in <a href="/how-scores-work/">How scores work</a>: a warning first, then "Plays fair: not met" for 6 months, then removal. We act only on clear evidence and ask for your side first.</p>
+
+<h2>6. Restricting, suspending or closing your account</h2>
+<ul>
+<li>If we restrict or suspend your account or any of your listings, we will give you a written statement of the reasons when it takes effect.</li>
+<li>If we decide to close your account, we will give you the reasons in writing <strong>at least 30 days before</strong> it closes, unless the law requires us to act sooner, there is an urgent risk to homeowners, or you have repeatedly broken these terms.</li>
+<li>You can reply with the facts through our complaints process. If we got it wrong, we will reinstate you without delay.</li>
+</ul>
+
+<h2>7. Complaints</h2>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with "Contractor complaint" in the subject. We will acknowledge it within 2 working days, and aim to give you our answer within 14 days. More detail is on <a href="/complaints/">complaints and disputes</a>.</p>
+
+<h2>8. Our responsibility to you</h2>
+<p>We provide the service with reasonable care and skill. We do not promise any number of leads or jobs. We are not responsible for loss of profit, business or opportunity. Our total responsibility to you in any 12 months is limited to the greater of £500 or the fees you paid us in that time. Nothing limits responsibility for death or personal injury caused by negligence, for fraud, or anything else the law does not let us limit.</p>
+
+<h2>9. Your data and content</h2>
+<p>You keep ownership of the photos, documents and text you upload. You let us show them on RenoWiseIQ to run the service. You can download a copy of your data from Help and info. When you close your account we remove your listing; finished-job records and reviews stay, as explained in the privacy notice.</p>
+</div></article>
+''')
+
+page("/review-policy/", "Review policy", "How RenoWiseIQ keeps reviews genuine, what we remove, and how to complain about a review.",
+     crumbs=[("Terms of use", "/terms/"), ("Review policy", None)],
+     body=f'''
+<article class="page"><div class="wrap narrow">
+<h1>Review policy</h1>
+<p class="meta">Version {TERMS_VERSION}</p>
+<p>Reviews are only useful if people can trust them. This is how we keep them honest.</p>
+
+<h2>Who can review</h2>
+<ul>
+<li>Only a homeowner who booked a contractor through RenoWiseIQ can review that contractor, and only for that job.</li>
+<li>Contractors rate homeowners too. Those ratings are only shown to other contractors.</li>
+<li>Neither side sees the other's review until both are in, or 14 days have passed.</li>
+<li>Nobody can buy reviews, swap them, review their own business, or be paid for a review. We never pay for reviews or offer anything for a good one.</li>
+</ul>
+
+<h2>We keep genuine reviews, good or bad</h2>
+<p>We do not hide, delay or reorder reviews because they are negative, and we never let contractors pay to remove them. A contractor can post one public reply to each review.</p>
+
+<h2>What we remove</h2>
+<p>We check written comments before they appear, and may remove or edit out parts that:</p>
+<ul>
+<li>are not about a genuine job through RenoWiseIQ, or are not the reviewer's own experience;</li>
+<li>contain personal details such as phone numbers, addresses or other people's names;</li>
+<li>are abusive, threatening, discriminatory or unlawful;</li>
+<li>are about something unrelated to the job.</li>
+</ul>
+<p>If we remove a review, we tell the person who wrote it why.</p>
+
+<h2>If a job is in dispute</h2>
+<p>If the homeowner and contractor disagree about whether a job finished or its final price, reviews for that job wait until the dispute is settled.</p>
+
+<h2>If you think a review is untrue or defamatory</h2>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with "Review complaint" in the subject. Tell us:</p>
+<ul>
+<li>your name and email address;</li>
+<li>which review it is, and which words you object to;</li>
+<li>why you think they are untrue or harmful, including the facts as you see them.</li>
+</ul>
+<p>Within 2 working days we will pass your complaint to the reviewer (without your contact details unless you agree) and ask them to respond within 5 days. If they do not respond, or agree to remove it, we remove it. If they stand by it, we tell you and leave it up, and you can take it further with them directly. This follows the process the Defamation (Operators of Websites) Regulations 2013 set out for websites.</p>
+</div></article>
+''')
+
+page("/refunds/", "Cancellations and refunds", "How cancellations and refunds work for RenoWiseIQ paid services.",
+     crumbs=[("Terms of use", "/terms/"), ("Cancellations and refunds", None)],
+     body=f'''
+<article class="page"><div class="wrap narrow">
+<h1>Cancellations and refunds</h1>
+<p class="meta">Version {TERMS_VERSION}</p>
+<p><strong>During the London pilot, everything is free.</strong> No one is charged. When paid services start, these rules apply, and you will always see the price and these rules before you pay.</p>
+
+<h2>Quote check credits (homeowners)</h2>
+<ul>
+<li>You can cancel and get a full refund for unused credits within 14 days of buying them.</li>
+<li>When you use a credit, the check starts straight away. We ask you to agree to that before you start, and once a check has started you cannot cancel that credit.</li>
+<li>If a check is faulty, for example it misread your quote, we will run it again free or refund that credit.</li>
+<li>Unused credits last 12 months from purchase.</li>
+</ul>
+
+<h2>Success fee (contractors)</h2>
+<ul>
+<li>No fee is due if a job is cancelled before work starts.</li>
+<li>If you and the homeowner agree a lower price in the app, the fee goes down to match.</li>
+<li>If you think a fee is wrong, tell us within 30 days of the statement and we will look at it.</li>
+</ul>
+
+<h2>Featured placements (contractors)</h2>
+<p>You can cancel at any time. It stops at the end of the period you have paid for. We do not refund days already shown, unless Featured did not work because of a fault on our side.</p>
+
+<h2>How to ask</h2>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> from your account's email address. Refunds go back to the card or method you paid with, normally within 14 days.</p>
+</div></article>
+''')
+
+page("/complaints/", "Complaints and disputes", "How to complain to RenoWiseIQ, and how we help when a homeowner and contractor disagree.",
+     crumbs=[("Terms of use", "/terms/"), ("Complaints and disputes", None)],
+     body=f'''
+<article class="page"><div class="wrap narrow">
+<h1>Complaints and disputes</h1>
+<p class="meta">Version {TERMS_VERSION}</p>
+
+<h2>Complaints about RenoWiseIQ</h2>
+<p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with "Complaint" in the subject and tell us what happened and what you would like us to do. We will acknowledge it within 2 working days and aim to give you a full answer within 14 days. If we need longer, we will tell you why.</p>
+<p>Complaints about a decision on your account (a warning, restriction, suspension or closure) are reviewed again, by someone who was not involved in the first decision where we can.</p>
+
+<h2>When a homeowner and contractor disagree</h2>
+<p>The building contract is between the homeowner and the contractor, so they are responsible for sorting out problems with the work. We can help:</p>
+<ol>
+<li><strong>Talk first.</strong> Use messages in the app, so there is a record.</li>
+<li><strong>Ask us to help.</strong> Press "Report a problem" on the job, or email us. We will look at the quote, agreed changes, messages and photos, and give both sides our view. This is free and voluntary. It is not a legal decision.</li>
+<li><strong>Take it further.</strong> If the contractor belongs to a trade body or scheme (for example Gas Safe, NICEIC, NAPIT or TrustMark), it may offer a complaints or dispute service. Citizens Advice can help homeowners with next steps, and claims up to £10,000 can go to the small claims court in England and Wales.</li>
+</ol>
+<p>While a job is in dispute, reviews for it wait, and we may pause any fee on it until it is settled.</p>
+
+<h2>Reporting unsafe or illegal content</h2>
+<p>If you see something on RenoWiseIQ that is illegal, unsafe or a scam, email us with "Report" in the subject and a link or description. We review reports as a priority and remove illegal content as soon as we know about it.</p>
 </div></article>
 ''')
 
@@ -751,7 +935,7 @@ def render(p):
 <div><div class="word">RenoWiseIQ</div><p>Plan wisely. Renovate confidently.</p><p><a href="{APP}">Open the app</a></p></div>
 <div><h2>Homeowners</h2><ul><li><a href="/homeowners/">How it works</a></li><li><a href="/cost-guides/">Cost guides</a></li><li><a href="/contractor-checks/">Contractor checks</a></li></ul></div>
 <div><h2>Contractors</h2><ul><li><a href="/contractors/">Join as a contractor</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/faqs/">FAQs</a></li></ul></div>
-<div><h2>RenoWiseIQ</h2><ul><li><a href="/about/">About and contact</a></li><li><a href="/how-scores-work/">How scores work</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
+<div><h2>RenoWiseIQ</h2><ul><li><a href="/about/">About and contact</a></li><li><a href="/how-scores-work/">How scores work</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/contractor-terms/">Contractor terms</a></li><li><a href="/review-policy/">Review policy</a></li><li><a href="/refunds/">Refunds</a></li><li><a href="/complaints/">Complaints</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
 </div>
 <p class="legal">© 2026 RenoWiseIQ, United Kingdom. ICO registration ZC326215.</p>
 </div></footer>
