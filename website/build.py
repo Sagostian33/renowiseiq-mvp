@@ -261,7 +261,7 @@ page("/contractors/", "For contractors", "Win renovation work from homeowners wi
 
 <section class="section alt"><div class="wrap narrow">
 <h2>What it costs</h2>
-<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1.5% of the job value excluding VAT, capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
+<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1.5% of the agreed job value (labour and materials, excluding VAT), capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
 <h2>Fair quoting</h2>
 <p>Homeowners see the overall price you quote, and any changes you agree with them. Ratings weigh how close the final bill was to the quote, so contractors who quote honestly do well.</p>
 {app_band("Become a founding contractor", "Free during the pilot. Listed within minutes for most trades.", "Join as a contractor")}
@@ -548,8 +548,8 @@ page("/how-scores-work/", "How contractor scores work", "How RenoWiseIQ works ou
      body=f'''
 <article class="page"><div class="wrap narrow">
 <h1>How contractor scores work</h1>
-<p class="meta">Updated 13 December 2026</p>
-<p>Every listed contractor has a <strong>Track record</strong> score out of 5. It mixes what homeowners say with facts the app records, so a good score has to be earned on real jobs.</p>
+<p class="meta">Updated 16 December 2026</p>
+<p>Every contractor builds a <strong>Track record</strong> score out of 5. It mixes what homeowners say with facts the app records, so a good score has to be earned on real jobs. Until a contractor has 3 reviewed jobs they show <strong>"New to RenoWiseIQ"</strong> instead of a score, so one early review cannot make or break them. New contractors appear in the list beside scored ones, with their checks shown.</p>
 
 <h2>Only real jobs count</h2>
 <p>Only a homeowner who booked a contractor through RenoWiseIQ, and whose job has finished, can leave a review. There is no time limit to leave one. Reviews of jobs done outside RenoWiseIQ are not accepted.</p>
@@ -587,7 +587,7 @@ page("/how-scores-work/", "How contractor scores work", "How RenoWiseIQ works ou
 <p>Neither side can see the other's review until both have been left, or 14 days have passed. Reviews can be changed for 14 days, until the other side's review is shown. If a job is in dispute, its reviews wait until the dispute is settled.</p>
 
 <h2>Plays fair</h2>
-<p>RenoWiseIQ is free for homeowners because contractors pay a small fee on jobs they win here. Taking a job away from RenoWiseIQ to avoid that fee breaks our rules. We look for warning signs, but we only act on clear evidence, and the contractor can always give their side first.</p>
+<p>RenoWiseIQ is free for homeowners. Once fees start after the London pilot, contractors pay a small fee on jobs they win here; during the pilot founding contractors pay nothing. Taking a job away from RenoWiseIQ to avoid that fee breaks our rules. We look for warning signs, but we only act on clear evidence, and the contractor can always give their side first.</p>
 <ul>
 <li><strong>Phone numbers and email addresses</strong> are hidden in messages until a quote is accepted.</li>
 <li><strong>First confirmed breach:</strong> a written warning, and the fee is still charged on the job.</li>
@@ -736,7 +736,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 <h2>4. The success fee</h2>
 <ul>
 <li>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay no fees.</li>
-<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1.5% of the job value excluding VAT, capped at £300 per job</strong>. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
+<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1.5% of the agreed job value, capped at £300 per job</strong>. The job value is the total price you and the homeowner agree for the whole job (labour and materials together), excluding VAT, plus any price changes you both agree in the app. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
 <li>The fee is fixed when the homeowner accepts your quote. Agreed price changes in the app change it; nothing else does.</li>
 <li>It is due when you and the homeowner both confirm the job is finished at the same final price. If the job is cancelled before work starts, no fee is due.</li>
 <li>We send one statement a month and take payment by card or the method shown.</li>
@@ -745,7 +745,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 </ul>
 
 <h2>5. Plays fair</h2>
-<p>RenoWiseIQ is free for homeowners because contractors pay a small fee on jobs they win. Taking a job outside RenoWiseIQ to avoid the fee breaks these terms. The steps we take are set out in <a href="/how-scores-work/">How scores work</a>: a warning first, then "Plays fair: not met" for 6 months, then removal. We act only on clear evidence and ask for your side first.</p>
+<p>RenoWiseIQ is free for homeowners. Once fees start after the London pilot, contractors pay a small fee on jobs they win; during the pilot founding contractors pay nothing. Taking a job outside RenoWiseIQ to avoid the fee breaks these terms. The steps we take are set out in <a href="/how-scores-work/">How scores work</a>: a warning first, then "Plays fair: not met" for 6 months, then removal. We act only on clear evidence and ask for your side first.</p>
 
 <h2>6. Restricting, suspending or closing your account</h2>
 <ul>
