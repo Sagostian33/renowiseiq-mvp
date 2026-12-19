@@ -261,7 +261,7 @@ page("/contractors/", "For contractors", "Win renovation work from homeowners wi
 
 <section class="section alt"><div class="wrap narrow">
 <h2>What it costs</h2>
-<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1.5% of the agreed job value (labour and materials, excluding VAT), capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
+<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1% of the agreed job value (labour and materials, excluding VAT), with a £3 minimum and capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
 <h2>Fair quoting</h2>
 <p>Homeowners see the overall price you quote, and any changes you agree with them. Ratings weigh how close the final bill was to the quote, so contractors who quote honestly do well.</p>
 {app_band("Become a founding contractor", "Free during the pilot. Listed within minutes for most trades.", "Join as a contractor")}
@@ -324,7 +324,7 @@ page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners during the Londo
 <tr><th scope="row">Seeing jobs, sending quotes and messaging</th><td>Free, no lead fees</td></tr>
 <tr><th scope="row">Quote helper for quotes to RenoWiseIQ homeowners</th><td>Free</td></tr>
 <tr><th scope="row">Founding contractors during the London pilot</th><td>No fees at all</td></tr>
-<tr><th scope="row">After the pilot</th><td>1.5% of the job value (ex VAT) on jobs you win through RenoWiseIQ, capped at £300 per job. Founding contractors keep this rate for 24 months</td></tr>
+<tr><th scope="row">After the pilot</th><td>1% of the job value (ex VAT) on jobs you win through RenoWiseIQ, minimum £3, capped at £300 per job. Founding contractors keep this rate for 24 months</td></tr>
 </tbody></table></div>
 <p>Nobody is charged without agreeing to the price in the app first, and we give at least 30 days' notice before any fee starts or changes. Full details: <a href="/contractor-terms/">contractor terms</a> and <a href="/refunds/">cancellations and refunds</a>.</p>
 {app_band()}
@@ -340,7 +340,7 @@ FAQS = [
     ("Is an estimate the same as a quote?", "No. An estimate is a guide to help you budget and judge quotes. Only a contractor who has seen the job can give you a quote."),
     ("How are contractors checked?", 'Every listed contractor has passed an ID check run by our partner Didit and a contact check. Gas work needs a Gas Safe number and notifiable electrical work a NICEIC or NAPIT number, which we check by hand. Extra checks show as dated badges. <a href="/contractor-checks/">Read more about checks</a>.'),
     ("Do I need to download an app?", "No. RenoWiseIQ works in any modern browser on a phone, tablet or computer. iPhone and Android apps will follow."),
-    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot the only fee is 1.5% of the job value (ex VAT) on jobs won through RenoWiseIQ, capped at £300 per job, with at least 30 days' notice before it starts."),
+    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot the only fee is 1% of the job value (ex VAT) on jobs won through RenoWiseIQ, with a £3 minimum and capped at £300 per job, with at least 30 days' notice before it starts."),
     ("How quickly will my company be listed?", "Most companies are listed within minutes of passing the ID check. If you do gas or electrical work, we check your registration by hand, usually within a working day."),
     ("Can I use RenoWiseIQ on a computer at the office?", "Yes. The app works on a desktop browser as well as a phone, which many contractors find easier for managing quotes and bookings."),
     ("Who runs RenoWiseIQ and how do I get help?", f'RenoWiseIQ is a small UK business, registered with the Information Commissioner\'s Office (registration ZC326215). For help, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
@@ -736,7 +736,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 <h2>4. The success fee</h2>
 <ul>
 <li>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay no fees.</li>
-<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1.5% of the agreed job value, capped at £300 per job</strong>. The job value is the total price you and the homeowner agree for the whole job (labour and materials together), excluding VAT, plus any price changes you both agree in the app. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
+<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1% of the agreed job value, with a £3 minimum and capped at £300 per job</strong>. The job value is the total price you and the homeowner agree for the whole job (labour and materials together), excluding VAT, plus any price changes you both agree in the app. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
 <li>The fee is fixed when the homeowner accepts your quote. Agreed price changes in the app change it; nothing else does.</li>
 <li>It is due when you and the homeowner both confirm the job is finished at the same final price. If the job is cancelled before work starts, no fee is due.</li>
 <li>We send one statement a month and take payment by card or the method shown.</li>
