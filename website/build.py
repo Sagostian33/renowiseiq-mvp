@@ -14,8 +14,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 DOMAIN = "https://renowiseiq.com"
 APP = "https://app.renowiseiq.com/"
 EMAIL = "support@renowiseiq.com"
-OPERATOR = "Anthony Rimmer, a sole trader, trading as RenoWiseIQ"
-ADDRESS = "10 Avondale, Truro Road, London, N22 8DP"
+OPERATOR = "RenoWiseIQ, a sole trader business based in the UK"
 UPDATED = date(2026, 12, 11)
 UPDATED_TEXT = "11 December 2026"
 SITE_TITLE = "RenoWiseIQ: renovation costs, quote checks and trusted contractors"
@@ -128,13 +127,13 @@ def page(path, title, description, body, crumbs=None, schema=None, ptype="websit
 
 
 # ---------------------------------------------------------------- Home
-page("/", "Home", "Free renovation cost estimates, quote checks and checked contractors for UK homeowners. Plan wisely, renovate confidently. Now piloting in London.",
+page("/", "Home", "Free renovation cost estimates, quote checks and checked contractors for UK homeowners. Plan wisely, renovate confidently. Now open in London.",
      full_title=SITE_TITLE,
      schema=[ORG_SCHEMA, {"@context": "https://schema.org", "@type": "WebSite", "name": "RenoWiseIQ", "url": DOMAIN + "/"}],
      body=f'''
 <section class="hero"><div class="wrap grid">
 <div>
-<p class="badge">Now piloting in London</p>
+<p class="badge">Now open in London</p>
 <h1>Know what your renovation should cost before you spend a penny</h1>
 <p class="lead">RenoWiseIQ helps homeowners avoid costly renovation mistakes. Get a free cost estimate, check whether a quote looks fair, and find contractors whose checks you can see for yourself.</p>
 <div class="cta-row"><a class="btn" href="{APP}">Get a free estimate</a><a class="btn ghost" href="/contractors/">I'm a contractor</a></div>
@@ -147,7 +146,7 @@ page("/", "Home", "Free renovation cost estimates, quote checks and checked cont
 <h2>Three ways RenoWiseIQ helps</h2>
 <div class="cards">
 {card("calc", "Free cost estimate", "Tell the RenoWiseIQ Advisor about your project in plain words. You get a likely price range with the assumptions spelled out, so you know what is and isn't included.")}
-{card("doc", "Quote check", "Already have a quote? Upload it for a price check and an assessment of scope gaps, exclusions and risks. Free during the London pilot.")}
+{card("doc", "Quote check", "Already have a quote? Upload it for a price check and an assessment of scope gaps, exclusions and risks. Free for now.")}
 {card("shield", "Checked contractors", "Ask for quotes from local tradespeople. Every listed contractor has passed an ID check, and you can see which other checks they hold and when they were done.")}
 </div>
 </div></section>
@@ -164,9 +163,9 @@ page("/", "Home", "Free renovation cost estimates, quote checks and checked cont
 </div></section>
 
 <section class="section alt"><div class="wrap">
-{split("london-terraces", "A row of brick terraced houses with front gardens in warm evening light", """<p class="badge">London pilot</p>
+{split("london-terraces", "A row of brick terraced houses with front gardens in warm evening light", """<p class="badge">Starting in London</p>
 <h2>Starting in London</h2>
-<p>We're piloting in London with four kinds of work: new kitchens, new bathrooms, general plumbing and general electrical work. Starting small lets us get every step right for homeowners and contractors before we grow.</p>
+<p>We're starting in London with four kinds of work: new kitchens, new bathrooms, general plumbing and general electrical work. Starting small lets us get every step right for homeowners and contractors before we grow.</p>
 <p>You can get a free estimate for most home projects anywhere in the UK today.</p>
 <p><a class="btn" href="/homeowners/">How it works for homeowners</a></p>""")}
 </div></section>
@@ -178,7 +177,7 @@ GUIDE_CARDS
 
 <section class="section alt"><div class="wrap">
 {split("plans-laptop", "Floor plans on a laptop and printed drawings on a wooden table", """<h2>Are you a contractor?</h2>
-<p>Win work from homeowners who arrive with a clear brief and a realistic budget. Joining is free, founding contractors pay no fees during the pilot, and most companies are listed within minutes of their ID check.</p>
+<p>Win work from homeowners who arrive with a clear brief and a realistic budget. Joining is free, your first 3 jobs through RenoWiseIQ are free, and most companies are listed within minutes of their ID check.</p>
 <p><a class="btn" href="/contractors/">See how it works for contractors</a></p>""", flip=True)}
 </div></section>
 ''')
@@ -202,7 +201,7 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 <div class="cards">
 {card("chat", "Talk it through", "The RenoWiseIQ Advisor asks a few simple questions about your home and your plans, then gives you a price range first and the detail after.")}
 {card("calc", "Get a free estimate", "See a likely range for your job, what it assumes, and what it leaves out, such as moving rooms, structural work or design fees.")}
-{card("doc", "Check a quote", "Upload a quote for a price check, free during the pilot. We'll tell you plainly whether we have enough evidence and where our figures come from.")}
+{card("doc", "Check a quote", "Upload a quote for a price check, free for now. We'll tell you plainly whether we have enough evidence and where our figures come from.")}
 {card("shield", "Find checked trades", "Request quotes from contractors near you. See each company's checks, ratings and how far away they are before you choose.")}
 {card("pin", "Keep it in one place", "Your projects, quotes, messages and alerts sit together in your account, so nothing gets lost in texts and emails.")}
 {card("star", "Rate the job", "When the job is done, you rate it. Ratings count how close the final bill was to the quote, not just how friendly the contractor was.")}
@@ -215,7 +214,7 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 </div></section>
 <section class="section"><div class="wrap narrow">
 <h2>Where we work</h2>
-<p>We're piloting in <strong>London</strong> with four kinds of work: <strong>new kitchens</strong>, <strong>new bathrooms</strong>, <strong>general plumbing</strong> and <strong>general electrical work</strong>. You can get a free estimate for most home projects anywhere in the UK, and we'll add more areas and trades as the pilot grows.</p>
+<p>We're starting in <strong>London</strong> with four kinds of work: <strong>new kitchens</strong>, <strong>new bathrooms</strong>, <strong>general plumbing</strong> and <strong>general electrical work</strong>. You can get a free estimate for most home projects anywhere in the UK, and we'll add more areas and trades as we grow.</p>
 <h2>App or website?</h2>
 <p>Both. RenoWiseIQ runs in any modern browser, so you can use it on a computer at home and carry on from your phone at the shop. Phone apps for iPhone and Android will follow.</p>
 {app_band()}
@@ -223,7 +222,7 @@ page("/homeowners/", "For homeowners", "Plan your renovation with a free cost es
 ''')
 
 # ---------------------------------------------------------------- Contractors
-page("/contractors/", "For contractors", "Win renovation work from homeowners with a clear brief and a realistic budget. Free to join, no lead fees, founding contractors pay nothing during the London pilot.",
+page("/contractors/", "For contractors", "Win renovation work from homeowners with a clear brief and a realistic budget. Free to join, no lead fees, and your first 3 jobs are free.",
      crumbs=[("For contractors", None)],
      body=f'''
 <section class="hero"><div class="wrap grid">
@@ -241,7 +240,7 @@ page("/contractors/", "For contractors", "Win renovation work from homeowners wi
 <h2>Why contractors join</h2>
 <div class="cards">
 {card("doc", "Clear briefs", "Homeowners describe the job with help from our Advisor, so you get the room, the scope and the budget up front, not a vague one-liner.")}
-{card("pound", "No lead fees", "Seeing jobs and sending quotes is free. During the pilot, founding contractors pay no fees at all.")}
+{card("pound", "No lead fees", "Seeing jobs and sending quotes is free, and as a new business we waive the fee on your first 3 jobs.")}
 {card("pin", "Jobs near you, your way", "See every job by default with the distance from your registered address, or set a maximum travel distance.")}
 {card("star", "A fair track record", "Ratings reward contractors who finish on time and on budget. Small firms and sole traders are judged on their work, not their size.")}
 {card("chat", "Built-in messaging", "Talk to the homeowner, send revised quotes and agree changes in one place, with a record of what was agreed.")}
@@ -263,10 +262,10 @@ page("/contractors/", "For contractors", "Win renovation work from homeowners wi
 
 <section class="section alt"><div class="wrap narrow">
 <h2>What it costs</h2>
-<p>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay nothing. After the pilot, the only fee is a success fee on jobs you win through RenoWiseIQ: 1% of the agreed job value (labour and materials, excluding VAT), with a £3 minimum and capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
+<p>Joining, being listed, seeing jobs and quoting are free. As a new-business offer, the fee is waived on your first 3 jobs. After that, the only fee is a success fee on jobs you win through RenoWiseIQ: 1% of the agreed job value (labour and materials, excluding VAT), with a £3 minimum and capped at £300 per job, and founding contractors keep that rate for 24 months. You'll get at least 30 days' notice and agree to it in the app first. <a href="/pricing/">See pricing</a>.</p>
 <h2>Fair quoting</h2>
 <p>Homeowners see the overall price you quote, and any changes you agree with them. Ratings weigh how close the final bill was to the quote, so contractors who quote honestly do well.</p>
-{app_band("Become a founding contractor", "Free during the pilot. Listed within minutes for most trades.", "Join as a contractor")}
+{app_band("Become a founding contractor", "Your first 3 jobs are free. Listed within minutes for most trades.", "Join as a contractor")}
 </div></section>
 ''')
 
@@ -305,19 +304,19 @@ page("/contractor-checks/", "How contractor checks work", "Every contractor on R
 ''')
 
 # ---------------------------------------------------------------- Pricing
-page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners during the London pilot, and free for founding contractors. See what is free and what's planned.",
+page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners, and contractors get their first 3 jobs free. See what is free and what's planned.",
      crumbs=[("Pricing", None)],
      body=f'''
 <article class="page"><div class="wrap narrow">
 <h1>Pricing</h1>
-<p class="lead">Simple and fair. During the London pilot, almost everything is free.</p>
+<p class="lead">Simple and fair. Almost everything is free at the moment.</p>
 
 <h2>For homeowners</h2>
 <div class="table-wrap"><table><thead><tr><th scope="col">What you get</th><th scope="col">Price</th></tr></thead><tbody>
 <tr><th scope="row">Free cost estimate with the RenoWiseIQ Advisor</th><td>Free</td></tr>
 <tr><th scope="row">Quick price check on a quote</th><td>Free</td></tr>
 <tr><th scope="row">Requesting quotes from checked contractors, messaging and project tracking</th><td>Free</td></tr>
-<tr><th scope="row">Full quote assessment (scope gaps, exclusions, risks)</th><td>Free during the London pilot. Later, a small price per quote with cheaper bundles</td></tr>
+<tr><th scope="row">Full quote assessment (scope gaps, exclusions, risks)</th><td>Free for now. Later, a small price per quote with cheaper bundles</td></tr>
 </tbody></table></div>
 
 <h2>For contractors</h2>
@@ -325,8 +324,8 @@ page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners during the Londo
 <tr><th scope="row">Joining, ID check and listing</th><td>Free</td></tr>
 <tr><th scope="row">Seeing jobs, sending quotes and messaging</th><td>Free, no lead fees</td></tr>
 <tr><th scope="row">Quote helper for quotes to RenoWiseIQ homeowners</th><td>Free</td></tr>
-<tr><th scope="row">Founding contractors during the London pilot</th><td>No fees at all</td></tr>
-<tr><th scope="row">After the pilot</th><td>1% of the job value (ex VAT) on jobs you win through RenoWiseIQ, minimum £3, capped at £300 per job. Founding contractors keep this rate for 24 months</td></tr>
+<tr><th scope="row">Your first 3 jobs through RenoWiseIQ</th><td>No fee</td></tr>
+<tr><th scope="row">After your first 3 jobs</th><td>1% of the job value (ex VAT) on jobs you win through RenoWiseIQ, minimum £3, capped at £300 per job. Founding contractors keep this rate for 24 months</td></tr>
 </tbody></table></div>
 <p>Nobody is charged without agreeing to the price in the app first, and we give at least 30 days' notice before any fee starts or changes. Full details: <a href="/contractor-terms/">contractor terms</a> and <a href="/refunds/">cancellations and refunds</a>.</p>
 {app_band()}
@@ -335,14 +334,14 @@ page("/pricing/", "Pricing", "RenoWiseIQ is free for homeowners during the Londo
 
 # ---------------------------------------------------------------- FAQs
 FAQS = [
-    ("What is RenoWiseIQ?", "RenoWiseIQ helps UK homeowners avoid costly renovation mistakes. You can get a free cost estimate and request quotes from contractors whose checks you can see. You can also have a quote checked, free during the pilot."),
-    ("Is RenoWiseIQ free for homeowners?", "Yes. The cost estimate, requesting quotes, messaging contractors and tracking your project are all free. Quote checks are free during the London pilot. Later, a quick price check stays free and a deeper assessment will cost a small price per quote."),
-    ("Where does RenoWiseIQ work?", "We're piloting in London for new kitchens, new bathrooms, general plumbing and general electrical work. You can get a free estimate for most home projects anywhere in the UK."),
+    ("What is RenoWiseIQ?", "RenoWiseIQ helps UK homeowners avoid costly renovation mistakes. You can get a free cost estimate and request quotes from contractors whose checks you can see. You can also have a quote checked, free for now."),
+    ("Is RenoWiseIQ free for homeowners?", "Yes. The cost estimate, requesting quotes, messaging contractors and tracking your project are all free. Quote checks are free for now. Later, a quick price check stays free and a deeper assessment will cost a small price per quote."),
+    ("Where does RenoWiseIQ work?", "We're starting in London with new kitchens, new bathrooms, general plumbing and general electrical work. You can get a free estimate for most home projects anywhere in the UK."),
     ("Where do your price ranges come from?", "Our first ranges come from published UK cost guides, which we review and turn into ranges with clear assumptions. As people use RenoWiseIQ we add prices from real quotes, anonymously, so estimates follow the local market. Every estimate says which kind of evidence it is based on."),
     ("Is an estimate the same as a quote?", "No. An estimate is a guide to help you budget and judge quotes. Only a contractor who has seen the job can give you a quote."),
     ("How are contractors checked?", 'Every listed contractor has passed an ID check run by our partner Didit and a contact check. Gas work needs a Gas Safe number and notifiable electrical work a NICEIC or NAPIT number, which we check by hand. Extra checks show as dated badges. <a href="/contractor-checks/">Read more about checks</a>.'),
     ("Do I need to download an app?", "No. RenoWiseIQ works in any modern browser on a phone, tablet or computer. iPhone and Android apps will follow."),
-    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and founding contractors pay no fees during the pilot. After the pilot the only fee is 1% of the job value (ex VAT) on jobs won through RenoWiseIQ, with a £3 minimum and capped at £300 per job, with at least 30 days' notice before it starts."),
+    ("I'm a contractor. What does it cost?", "Joining, getting listed and quoting are free, and the fee is waived on your first 3 jobs. After that the only fee is 1% of the job value (ex VAT) on jobs won through RenoWiseIQ, with a £3 minimum and capped at £300 per job."),
     ("How quickly will my company be listed?", "Most companies are listed within minutes of passing the ID check. If you do gas or electrical work, we check your registration by hand, usually within a working day."),
     ("Can I use RenoWiseIQ on a computer at the office?", "Yes. The app works on a desktop browser as well as a phone, which many contractors find easier for managing quotes and bookings."),
     ("Who runs RenoWiseIQ and how do I get help?", f'RenoWiseIQ is a small UK business, registered with the Information Commissioner\'s Office (registration ZC326215). For help, email <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
@@ -515,11 +514,11 @@ page("/about/", "About and contact", "Who runs RenoWiseIQ, why it exists and how
 <p class="lead">RenoWiseIQ exists to help homeowners avoid expensive renovation mistakes, and to help good contractors win work fairly.</p>
 {photo("living-room-fireplace", "A bright living room with a fireplace, sofas and tall sash windows", "photo wide", eager=True)}
 <p>Renovating is one of the biggest things most people spend money on, yet it's hard to know what a job should cost, whether a quote is complete, or who to trust. RenoWiseIQ brings those answers together: realistic price ranges, plain-English quote checks (coming soon), and contractors whose checks and track record are out in the open.</p>
-<p>We're starting with a pilot in London, focused on new kitchens, new bathrooms, general plumbing and general electrical work, so we can get the experience right for homeowners and contractors before we grow.</p>
+<p>We're starting in London, focused on new kitchens, new bathrooms, general plumbing and general electrical work, so we can get the experience right for homeowners and contractors before we grow.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Company information</h2>
-<p>RenoWiseIQ is run by {OPERATOR}. Business address: {ADDRESS}. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
+<p>{OPERATOR}. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
 {app_band()}
 </div></article>
 ''')
@@ -540,7 +539,7 @@ page("/privacy/", "Website privacy", "How this website handles your data: no coo
 <li><strong>Fonts and images</strong> are served from this website, not from third parties.</li>
 </ul>
 <p>When you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a>, our full privacy notice applies. You can read it in the app under Help and info, then Privacy notice.</p>
-<p>The data controller is {OPERATOR}, {ADDRESS}, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>The data controller is {OPERATOR}, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </div></article>
 ''')
 
@@ -589,7 +588,7 @@ page("/how-scores-work/", "How contractor scores work", "How RenoWiseIQ works ou
 <p>Neither side can see the other's review until both have been left, or 14 days have passed. Reviews can be changed for 14 days, until the other side's review is shown. If a job is in dispute, its reviews wait until the dispute is settled.</p>
 
 <h2>Plays fair</h2>
-<p>RenoWiseIQ is free for homeowners. Once fees start after the London pilot, contractors pay a small fee on jobs they win here; during the pilot founding contractors pay nothing. Taking a job away from RenoWiseIQ to avoid that fee breaks our rules. We look for warning signs, but we only act on clear evidence, and the contractor can always give their side first.</p>
+<p>RenoWiseIQ is free for homeowners. Contractors pay a small fee on jobs they win here, after their first 3 jobs, which are free. Taking a job away from RenoWiseIQ to avoid that fee breaks our rules. We look for warning signs, but we only act on clear evidence, and the contractor can always give their side first.</p>
 <ul>
 <li><strong>Phone numbers and email addresses</strong> are hidden in messages until a quote is accepted.</li>
 <li><strong>First confirmed breach:</strong> a written warning, and the fee is still charged on the job.</li>
@@ -613,7 +612,7 @@ page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner o
 <article class="page"><div class="wrap narrow">
 <h1>Terms of use</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is run by {OPERATOR}, {ADDRESS} (ICO registration ZC326215). Contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is a sole trader business based in the UK (ICO registration ZC326215). Contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <p>They are written in plain English on purpose. They work together with:</p>
 <ul>
 <li><a href="/contractor-terms/">Contractor terms</a> (for contractors only, including fees and how listings are ordered)</li>
@@ -691,7 +690,7 @@ page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner o
 </ul>
 
 <h2>10. The service itself</h2>
-<p>We work hard to keep RenoWiseIQ available and accurate, but we may change, pause or stop parts of it, for example to fix problems or improve it. During the London pilot some features are new and may change quickly. If we stop a service you have paid for, we will refund the part you have not used.</p>
+<p>We work hard to keep RenoWiseIQ available and accurate, but we may change, pause or stop parts of it, for example to fix problems or improve it. As a new service, some features are new and may change quickly. If we stop a service you have paid for, we will refund the part you have not used.</p>
 
 <h2>11. Your data</h2>
 <p>How we use personal data is explained in the privacy notice in the app, under Help and info.</p>
@@ -701,6 +700,9 @@ page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner o
 
 <h2>13. Changes and law</h2>
 <p>We may update these terms. We will tell you about important changes before they apply, and ask you to accept them. These terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, you can also bring a claim in your local courts.</p>
+
+<h2>14. Business details</h2>
+<p>RenoWiseIQ is a sole trader business based in the UK. Registered business address, for legal notices only: 10 Avondale, Truro Road, London, N22 8DP. For anything else, please email <a href="mailto:{EMAIL}">{EMAIL}</a>, which is the fastest way to reach us.</p>
 </div></article>
 ''')
 
@@ -710,7 +712,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 <article class="page"><div class="wrap narrow">
 <h1>Contractor terms</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>These terms apply to businesses using RenoWiseIQ as a contractor, together with the <a href="/terms/">terms of use</a>. RenoWiseIQ is run by {OPERATOR}, {ADDRESS}. You use RenoWiseIQ as a business, not as a consumer.</p>
+<p>These terms apply to businesses using RenoWiseIQ as a contractor, together with the <a href="/terms/">terms of use</a>. RenoWiseIQ is a sole trader business based in the UK. You use RenoWiseIQ as a business, not as a consumer.</p>
 
 <h2>1. Getting listed</h2>
 <ul>
@@ -737,8 +739,8 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 
 <h2>4. The success fee</h2>
 <ul>
-<li>Joining, being listed, seeing jobs and quoting are free. During the London pilot, founding contractors pay no fees.</li>
-<li>When fees start, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1% of the agreed job value, with a £3 minimum and capped at £300 per job</strong>. The job value is the total price you and the homeowner agree for the whole job (labour and materials together), excluding VAT, plus any price changes you both agree in the app. This is our founding contractor rate; founding contractors keep it for 24 months from when fees start.</li>
+<li>Joining, being listed, seeing jobs and quoting are free. As a new-business offer, the fee is waived on your first 3 jobs. We may stop offering this to new sign-ups at any time; if you have already joined, you keep your free jobs.</li>
+<li>After your free jobs, the fee is charged only on jobs you win through RenoWiseIQ: <strong>1% of the agreed job value, with a £3 minimum and capped at £300 per job</strong>. The job value is the total price you and the homeowner agree for the whole job (labour and materials together), excluding VAT, plus any price changes you both agree in the app. This is our founding contractor rate; founding contractors keep it fixed for 24 months.</li>
 <li>The fee is fixed when the homeowner accepts your quote. Agreed price changes in the app change it; nothing else does.</li>
 <li><strong>When the fee becomes due.</strong> If you confirm the job is finished, the fee is due straight away at the price you confirm. If the homeowner confirms first, you have 7 days to confirm, or to tell us the job is not finished; after 7 days with no reply the fee is due at the homeowner's price. If nobody confirms, we treat the job as finished on the start date plus the duration you quoted (capped at 1.5 times what is typical for that kind of job) plus 14 days, and we remind you both 7 days before. You can extend a job up to twice, by up to 60 days. A dispute pauses the clock while we look at it. If the job is cancelled before work starts, no fee is due.</li>
 <li>We send one statement a month. You will be asked to give us a payment method (card or Direct Debit) and agree we may collect fees from it.</li>
@@ -748,7 +750,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 </ul>
 
 <h2>5. Plays fair</h2>
-<p>RenoWiseIQ is free for homeowners. Once fees start after the London pilot, contractors pay a small fee on jobs they win; during the pilot founding contractors pay nothing. Taking a job outside RenoWiseIQ to avoid the fee breaks these terms. The steps we take are set out in <a href="/how-scores-work/">How scores work</a>: a warning first, then "Plays fair: not met" for 6 months, then removal. We act only on clear evidence and ask for your side first.</p>
+<p>RenoWiseIQ is free for homeowners. Contractors pay a small fee on jobs they win, after their first 3 jobs, which are free. Taking a job outside RenoWiseIQ to avoid the fee breaks these terms. The steps we take are set out in <a href="/how-scores-work/">How scores work</a>: a warning first, then "Plays fair: not met" for 6 months, then removal. We act only on clear evidence and ask for your side first.</p>
 
 <h2>6. Restricting, suspending or closing your account</h2>
 <ul>
@@ -817,7 +819,7 @@ page("/refunds/", "Cancellations and refunds", "How cancellations and refunds wo
 <article class="page"><div class="wrap narrow">
 <h1>Cancellations and refunds</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p><strong>During the London pilot, everything is free.</strong> No one is charged. When paid services start, these rules apply, and you will always see the price and these rules before you pay.</p>
+<p><strong>At the moment, everything is free for homeowners.</strong> No one is charged. When paid services start, these rules apply, and you will always see the price and these rules before you pay.</p>
 
 <h2>Quote check credits (homeowners)</h2>
 <ul>
@@ -848,7 +850,7 @@ page("/complaints/", "Complaints and disputes", "How to complain to RenoWiseIQ, 
 <article class="page"><div class="wrap narrow">
 <h1>Complaints and disputes</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>You can write to us by email at <a href="mailto:{EMAIL}">{EMAIL}</a> or by post to {OPERATOR}, {ADDRESS}.</p>
+<p>You can write to us by email at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>Complaints about RenoWiseIQ</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with "Complaint" in the subject and tell us what happened and what you would like us to do. We will acknowledge it within 2 working days and aim to give you a full answer within 14 days. If we need longer, we will tell you why.</p>
@@ -941,7 +943,7 @@ def render(p):
 <div><h2>Contractors</h2><ul><li><a href="/contractors/">Join as a contractor</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/faqs/">FAQs</a></li></ul></div>
 <div><h2>RenoWiseIQ</h2><ul><li><a href="/about/">About and contact</a></li><li><a href="/how-scores-work/">How scores work</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/contractor-terms/">Contractor terms</a></li><li><a href="/review-policy/">Review policy</a></li><li><a href="/refunds/">Refunds</a></li><li><a href="/complaints/">Complaints</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
 </div>
-<p class="legal">© 2026 RenoWiseIQ, run by {OPERATOR}, {ADDRESS}. ICO registration ZC326215.</p>
+<p class="legal">© 2026 RenoWiseIQ. ICO registration ZC326215.</p>
 </div></footer>
 <script>
 (function(){{var b=document.querySelector('.menu-toggle'),n=document.getElementById('site-nav');if(!b)return;b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');}});}})();
