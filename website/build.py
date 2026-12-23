@@ -14,8 +14,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 DOMAIN = "https://renowiseiq.com"
 APP = "https://app.renowiseiq.com/"
 EMAIL = "support@renowiseiq.com"
-OPERATOR = "Anthony Rimmer, a sole trader, trading as RenoWiseIQ"
-ADDRESS = "10 Avondale, Truro Road, London, N22 8DP"
+OPERATOR = "RenoWiseIQ, a sole trader business based in the UK"
 UPDATED = date(2026, 12, 11)
 UPDATED_TEXT = "11 December 2026"
 SITE_TITLE = "RenoWiseIQ: renovation costs, quote checks and trusted contractors"
@@ -519,7 +518,7 @@ page("/about/", "About and contact", "Who runs RenoWiseIQ, why it exists and how
 <h2>Contact</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <h2>Company information</h2>
-<p>RenoWiseIQ is run by {OPERATOR}. Business address: {ADDRESS}. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
+<p>{OPERATOR}. We are registered with the Information Commissioner's Office, registration number ZC326215.</p>
 {app_band()}
 </div></article>
 ''')
@@ -540,7 +539,7 @@ page("/privacy/", "Website privacy", "How this website handles your data: no coo
 <li><strong>Fonts and images</strong> are served from this website, not from third parties.</li>
 </ul>
 <p>When you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a>, our full privacy notice applies. You can read it in the app under Help and info, then Privacy notice.</p>
-<p>The data controller is {OPERATOR}, {ADDRESS}, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>The data controller is {OPERATOR}, registered with the Information Commissioner's Office (ZC326215). Questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 </div></article>
 ''')
 
@@ -613,7 +612,7 @@ page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner o
 <article class="page"><div class="wrap narrow">
 <h1>Terms of use</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is run by {OPERATOR}, {ADDRESS} (ICO registration ZC326215). Contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>These terms apply when you use the RenoWiseIQ app at <a href="{APP}">app.renowiseiq.com</a> as a homeowner or a contractor. RenoWiseIQ is a sole trader business based in the UK (ICO registration ZC326215). Contact us at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 <p>They are written in plain English on purpose. They work together with:</p>
 <ul>
 <li><a href="/contractor-terms/">Contractor terms</a> (for contractors only, including fees and how listings are ordered)</li>
@@ -710,7 +709,7 @@ page("/contractor-terms/", "Contractor terms", "The extra terms for contractors 
 <article class="page"><div class="wrap narrow">
 <h1>Contractor terms</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>These terms apply to businesses using RenoWiseIQ as a contractor, together with the <a href="/terms/">terms of use</a>. RenoWiseIQ is run by {OPERATOR}, {ADDRESS}. You use RenoWiseIQ as a business, not as a consumer.</p>
+<p>These terms apply to businesses using RenoWiseIQ as a contractor, together with the <a href="/terms/">terms of use</a>. RenoWiseIQ is a sole trader business based in the UK. You use RenoWiseIQ as a business, not as a consumer.</p>
 
 <h2>1. Getting listed</h2>
 <ul>
@@ -848,7 +847,7 @@ page("/complaints/", "Complaints and disputes", "How to complain to RenoWiseIQ, 
 <article class="page"><div class="wrap narrow">
 <h1>Complaints and disputes</h1>
 <p class="meta">Version {TERMS_VERSION}</p>
-<p>You can write to us by email at <a href="mailto:{EMAIL}">{EMAIL}</a> or by post to {OPERATOR}, {ADDRESS}.</p>
+<p>You can write to us by email at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
 
 <h2>Complaints about RenoWiseIQ</h2>
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> with "Complaint" in the subject and tell us what happened and what you would like us to do. We will acknowledge it within 2 working days and aim to give you a full answer within 14 days. If we need longer, we will tell you why.</p>
@@ -941,7 +940,7 @@ def render(p):
 <div><h2>Contractors</h2><ul><li><a href="/contractors/">Join as a contractor</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/faqs/">FAQs</a></li></ul></div>
 <div><h2>RenoWiseIQ</h2><ul><li><a href="/about/">About and contact</a></li><li><a href="/how-scores-work/">How scores work</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/contractor-terms/">Contractor terms</a></li><li><a href="/review-policy/">Review policy</a></li><li><a href="/refunds/">Refunds</a></li><li><a href="/complaints/">Complaints</a></li><li><a href="/privacy/">Website privacy</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li></ul></div>
 </div>
-<p class="legal">© 2026 RenoWiseIQ, run by {OPERATOR}, {ADDRESS}. ICO registration ZC326215.</p>
+<p class="legal">© 2026 RenoWiseIQ. ICO registration ZC326215.</p>
 </div></footer>
 <script>
 (function(){{var b=document.querySelector('.menu-toggle'),n=document.getElementById('site-nav');if(!b)return;b.addEventListener('click',function(){{var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');}});}})();
