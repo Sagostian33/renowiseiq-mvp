@@ -700,6 +700,9 @@ page("/terms/", "Terms of use", "The terms for using RenoWiseIQ as a homeowner o
 
 <h2>13. Changes and law</h2>
 <p>We may update these terms. We will tell you about important changes before they apply, and ask you to accept them. These terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, you can also bring a claim in your local courts.</p>
+
+<h2>14. Business details</h2>
+<p>RenoWiseIQ is a sole trader business based in the UK. Registered business address, for legal notices only: 10 Avondale, Truro Road, London, N22 8DP. For anything else, please email <a href="mailto:{EMAIL}">{EMAIL}</a>, which is the fastest way to reach us.</p>
 </div></article>
 ''')
 
